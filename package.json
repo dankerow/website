@@ -30,7 +30,7 @@
     "vue-router": "^5.7.0"
   },
   "devDependencies": {
-    "@types/node": "^24.19.5",
+    "@types/node": "^26.6.12",
     "eslint": "10.16.0",
     "typescript": "^6.0.3"
   },
